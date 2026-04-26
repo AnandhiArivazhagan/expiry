@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Manrope:wght@600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Manrope", sans-serif;
+  
+  --color-brand: #2563eb;
+  --color-brand-hover: #1d4ed8;
+  --color-surface: #f1f5f9;
+  --color-border: #e2e8f0;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased bg-surface text-slate-900;
+  }
+  
+  h1, h2, h3, .font-headline {
+    @apply font-headline tracking-tight;
+  }
+}
+
+@layer components {
+  .bento-card {
+    @apply bg-white border border-border rounded-[20px] p-6 shadow-sm transition-all duration-200 hover:border-brand/40;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}

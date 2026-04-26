@@ -1,0 +1,12 @@
+{
+  "name": "Digital Apothecary",
+  "description": "A precise and clinical health sanctuary for medication management and prescription tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "Image Extraction (OCR)",
+    "Medication Tracking",
+    "Family Health Management"
+  ]
+}
